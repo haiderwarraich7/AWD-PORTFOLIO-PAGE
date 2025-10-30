@@ -1,0 +1,125 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  transition: background 0.5s, color 0.5s;
+  scroll-behavior: smooth;
+}
+
+/* 🌿 LIGHT MODE (Leaf Green) */
+body.light {
+  background-color: #f4f9f4;
+  color: #1b4332;
+}
+
+body.light .navbar {
+  background-color: #e8f5e9 !important;
+}
+
+body.light .navbar a {
+  color: #1b4332 !important;
+}
+
+body.light .btn-primary {
+  background-color: #2d6a4f;
+  border-color: #2d6a4f;
+}
+
+body.light .btn-primary:hover {
+  background-color: #40916c;
+}
+
+body.light .btn-outline-primary {
+  border-color: #52b788;
+  color: #2d6a4f;
+}
+
+body.light .btn-outline-primary:hover {
+  background-color: #52b788;
+  color: #fff;
+}
+
+body.light .card {
+  background-color: #ffffff;
+  border: 1px solid #cce3d1;
+}
+
+body.light .project-card:hover {
+  transform: translateY(-4px);
+  border-color: #95d5b2;
+  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.15);
+}
+
+/* 🌲 DARK MODE */
+body.dark {
+  background-color: #081c15;
+  color: #e9f5ec;
+}
+
+body.dark .navbar {
+  background-color: #1b4332 !important;
+}
+
+body.dark .navbar a {
+  color: #d8f3dc !important;
+}
+
+body.dark .btn-primary {
+  background-color: #74c69d;
+  border-color: #74c69d;
+  color: #081c15;
+}
+
+body.dark .btn-primary:hover {
+  background-color: #95d5b2;
+}
+
+body.dark .btn-outline-primary {
+  border-color: #b7e4c7;
+  color: #b7e4c7;
+}
+
+body.dark .btn-outline-primary:hover {
+  background-color: #b7e4c7;
+  color: #081c15;
+}
+
+body.dark .card {
+  background-color: #1b4332;
+  border: 1px solid #2d6a4f;
+}
+
+body.dark .project-card:hover {
+  transform: translateY(-4px);
+  border-color: #74c69d;
+  box-shadow: 0 4px 12px rgba(180, 255, 200, 0.1);
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #b7e4c7, #d8f3dc);
+  padding: 120px 0;
+}
+
+body.dark .hero {
+  background: linear-gradient(to right, #1b4332, #2d6a4f);
+  color: #e9f5ec;
+}
+
+/* Cards & Animations */
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+  background-color: #e8f5e9;
+  color: #1b4332;
+}
+
+body.dark footer {
+  background-color: #1b4332;
+  color: #d8f3dc;
+}
